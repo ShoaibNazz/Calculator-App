@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <h1>Calculator</h1>
+        <div class="calculator">
+            <input type="text" id="display" disabled>
+            <br>
+            <div class="buttons">
+                <button class="border" onclick="clearDisplay()">AC</button>
+                <button class="border" onclick="deleteLast()">DEL</button>
+                <button class="border" onclick="appendValue('(') ">(</button>
+                <button class="border" onclick="appendValue(')') ">)</button>
+
+                <button class="border" onclick="appendValue('7') ">7</button>
+                <button class="border" onclick="appendValue('8') ">8</button>
+                <button class="border" onclick="appendValue('9') ">9</button>
+                <button class="border " onclick="appendValue('+') ">+</button>
+
+                <button class="border" onclick="appendValue('4') ">4</button>
+                <button class="border" onclick="appendValue('5') ">5</button>
+                <button class="border" onclick="appendValue('6') ">6</button>
+                <button class="border" id="sign" onclick="appendValue('-') ">-</button>
+
+                <button class="border" onclick="appendValue('1') ">1</button>
+                <button class="border" onclick="appendValue('2') ">2</button>
+                <button class="border" onclick="appendValue('3') ">3</button>
+                <button class="border " id="sign" onclick="appendValue('*') ">*</button>
+
+                <button class="border" onclick="appendValue('0') ">0</button>
+                <button class="border " id="sign" onclick="appendValue('.') ">.</button>
+                <button class="border " id="sign" onclick="calculate()">=</button>
+                <button class="border " id="sign" onclick="appendValue('/') ">/</button>
+            </div>
+        </div>
+    </main>
+    <script src="app.js"></script>
+</body>
+
+</html>
